@@ -38,7 +38,7 @@ class DirectoryIterator implements IteratorAggregate
         return new self($this->getGenerator($filter));
     }
 
-    private function getGenerator(callable $filter = null, callable $map = null): \Generator
+    private function getGenerator(?callable $filter = null, ?callable $map = null): \Generator
     {
         return (function () use ($filter, $map) {
             foreach ($this->directories as $key => $value) {
