@@ -17,7 +17,7 @@ interface Filesystem
 
     public function read(string $identifier): string;
 
-    public function listDirectory(string $identifier = null): DirectoryIterator;
+    public function listDirectory(?string $identifier = null): DirectoryIterator;
 
     public function lastModified(string $identifier): int;
 

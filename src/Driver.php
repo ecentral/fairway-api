@@ -18,7 +18,7 @@ class Driver implements Filesystem
 
     public function __construct(
         DriverClient $driverClient,
-        Config $config = null
+        ?Config $config = null
     ) {
         $this->driverClient = $driverClient;
         $this->config = $config ?? new Config();
@@ -59,7 +59,7 @@ class Driver implements Filesystem
         return $this->driverClient->read($identifier);
     }
 
-    public function listDirectory(string $identifier = null): DirectoryIterator
+    public function listDirectory(?string $identifier = null): DirectoryIterator
     {
         return $this->driverClient->listDirectory($identifier);
     }
