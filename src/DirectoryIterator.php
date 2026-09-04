@@ -1,6 +1,6 @@
 <?php
 
-declare(strict_types = 1);
+declare(strict_types=1);
 
 /*
  * This file is part of the "fairway_api" library by eCentral GmbH.
@@ -11,6 +11,7 @@ declare(strict_types = 1);
 
 namespace Fairway\FairwayFilesystemApi;
 
+use Generator;
 use IteratorAggregate;
 use Traversable;
 
@@ -38,7 +39,7 @@ class DirectoryIterator implements IteratorAggregate
         return new self($this->getGenerator($filter));
     }
 
-    private function getGenerator(?callable $filter = null, ?callable $map = null): \Generator
+    private function getGenerator(?callable $filter = null, ?callable $map = null): Generator
     {
         return (function () use ($filter, $map) {
             foreach ($this->directories as $key => $value) {
