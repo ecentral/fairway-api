@@ -1,6 +1,5 @@
 {
     "name": "fairway/filesystem-api",
-    "version": "0.2.0",
     "type": "library",
     "description": "Library providing an common interface for various fairway APIs.",
     "homepage": "https://ecentral.de/fairway-dam-typo3",
