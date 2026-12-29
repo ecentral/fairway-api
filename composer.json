@@ -3,7 +3,7 @@
     "type": "library",
     "description": "Library providing an common interface for various fairway APIs.",
     "homepage": "https://ecentral.de/fairway-dam-typo3",
-    "license": "MIT",
+    "license": "GPL-2.0-or-later",
     "keywords": [
         "Pixelboxx",
         "API"
