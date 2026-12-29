@@ -1,6 +1,5 @@
 {
     "name": "fairway/filesystem-api",
-    "version": "0.2.0",
     "type": "library",
     "description": "Library providing an common interface for various fairway APIs.",
     "homepage": "https://ecentral.de/fairway-dam-typo3",
@@ -43,7 +42,7 @@
     "require": {
         "php": "^8.2",
         "ext-json": "*",
-        "guzzlehttp/guzzle": "^7.4"
+        "guzzlehttp/guzzle": "^7.4 || ^8.0"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.2",
